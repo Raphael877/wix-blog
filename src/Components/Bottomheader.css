@@ -1,0 +1,131 @@
+.bottomheader{
+    width: 100%;
+    height: 8vh;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-inline: 20px;
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.1);
+    font-family: Madefor-Display-Bold,"Madefor Display",
+    "Helvetica Neue",
+    Helvetica,
+    Arial,
+    メイリオ,
+    Meiryo,
+    "ヒラギノ角ゴ Pro W3",
+    "Hiragino Kaku Gothic Pro W3",
+    "Hiragino Kaku Gothic Pro",
+    sans-serif;
+    position: sticky;
+    top: 0;
+    z-index: 1;
+    background-color: white;
+}
+.bottomheader-left{
+    width: 50%;
+    font-weight: 700;
+}
+.bottomheader-right{
+    width: 50%;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    height: 100%;
+}
+input{
+    display: none;
+}
+.bottomheader-right-login{
+    width: 90%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    align-items: center;
+}
+.build, .grow{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+.build-dropdown{
+    position: absolute;
+    top: 8vh;
+    right: 400px;
+    background-color: white;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    padding: 10px;
+    z-index: 1;
+    width: 200px;
+}
+.build-dropdown ul{
+    list-style-type: none;
+    & li{
+        padding: 12px;
+        font-size: 14px;     
+    }
+    & li:hover{
+        color: blueviolet;
+        cursor: pointer;
+    }
+    & .active{
+        font-weight: bold;
+        color: blueviolet;
+    }
+}
+.grow-dropdown{
+    position: absolute;
+    top: 8vh;
+    right: 200px;
+    background-color: white;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    padding: 10px;
+    z-index: 1;
+    width: 200px;
+}
+.grow-dropdown ul{
+    list-style-type: none;
+    & li{
+        padding: 12px;
+        font-size: 14px;     
+    }
+    & li:hover{
+        color: blueviolet;
+        cursor: pointer;
+    }
+}
+.build:hover, .grow:hover{
+    font-weight: 600;
+    cursor: pointer;
+}
+.create{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-block: 8px;
+    padding-inline: 22px;
+    background-color: #0b70fe;
+    border-radius: 25px;
+    color: white;
+    font-size: 12px;
+}
+.create:hover{
+    background-color:#2D83FF;
+    cursor: pointer;
+}
+.search{
+    font-size: 1.2em;
+}
+.search:hover{
+    color: #2D83FF;
+    cursor: pointer;
+}
+.horizon-line{
+    width: 1px;
+    background-color: #C0C2CE;
+    height: 30%;
+}
+.arrowdown{
+    font-size: 1.5em;
+    margin-left: 5px;
+}

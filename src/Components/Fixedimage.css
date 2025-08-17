@@ -1,0 +1,28 @@
+.fixed-image {
+  width: 100%;
+  height: 120vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.fixedcontainer{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    font-size: 2em;
+    width: 40%;
+    color: white;
+    gap: 50px;
+}   
+
+.fixedcontainer > button {
+    padding-block: 17px;
+    padding-inline: 32px;
+    font-size: 18px;
+    border: none;
+    border-radius: 35px;
+    color: blue;
+    background-color: white;
+    cursor: pointer;
+}

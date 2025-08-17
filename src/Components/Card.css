@@ -1,0 +1,49 @@
+.card-holder{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    width: 100%;
+    height: auto;
+    justify-self: center;
+    gap: 20px;
+    font-family: Madefor-Display-Bold,"Madefor Display",
+    "Helvetica Neue",
+    Helvetica,
+    Arial,
+    メイリオ,
+    Meiryo,
+    "ヒラギノ角ゴ Pro W3",
+    "Hiragino Kaku Gothic Pro W3",
+    "Hiragino Kaku Gothic Pro",
+    sans-serif;
+    background-color: white;
+}
+.card{
+    width: 350px;
+    height: 300px;
+    margin: 10px;
+    display: flex;
+    flex-direction: column;
+}
+.card-image{
+    width: 100%;
+    height: 60%;
+    background-size: cover;
+    background-repeat: no-repeat;
+
+}
+.card-image:hover{
+    cursor: pointer;
+}
+.card-title{
+    width: 100%;
+    height: 20%;
+    font-size: 24px;
+    font-weight:  600;
+    padding-top: 25px;
+    box-sizing: border-box;
+}
+.card-title:hover{
+    color: RGB(22, 106, 234);
+    cursor: pointer;
+}

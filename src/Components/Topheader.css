@@ -1,0 +1,99 @@
+.top-header{
+    width: 100%;
+    height: 11vh;
+    background-color: white;
+    display: flex;
+    align-items: center;
+    justify-self: center;
+    padding-inline: 20px;
+    box-shadow: rgba(201, 126, 126, 0.15) 1.95px 1.95px 2.6px;
+    font-size: 14.5px;
+    z-index: 1000;
+    font-family: Madefor-Display-Bold,"Madefor Display",
+"Helvetica Neue",
+Helvetica,
+Arial,
+メイリオ,
+Meiryo,
+"ヒラギノ角ゴ Pro W3",
+"Hiragino Kaku Gothic Pro W3",
+"Hiragino Kaku Gothic Pro",
+sans-serif;
+}
+.top-header-left{
+    width:40%;
+    height: 100%;
+    display: flex;
+    gap: 15px;
+    align-items: center;
+}
+.logo{
+    display: flex;
+    align-items: center;
+    font-size: 2.5em;
+    width: 20%;
+    font-family: sans-serif;
+    font-weight: 700;
+}
+.list{
+    width: 80%;
+    list-style-type: none;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 25px;
+}
+.horizon-line{
+    width: 1px;
+    background-color: #C0C2CE;
+    height: 30%;
+}
+.top-header-right{
+    width: 60%;
+    height: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-left: 20px;
+}
+.list-right{
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+.top-header-log{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    width: 40%;
+    justify-content: flex-end;
+    height: 100%;
+}
+.login{
+    text-decoration: underline;
+}
+.globe{
+    font-size: 1.2em;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.arrowdown{
+    font-size: 1.5em;
+}
+.list > li{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.globe:hover, .login:hover{
+    color: #2D83FF;
+}
+.wixel:hover, .wix-studio:hover, .enterprise:hover{
+    cursor: pointer;
+    font-weight: 700;
+}
+.list > li:hover{
+    font-weight: 700;
+    cursor: pointer;
+}
